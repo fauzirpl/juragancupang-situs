@@ -10,15 +10,20 @@ h1{font-size:clamp(28px,6vw,40px);line-height:1.2;margin:.3em 0}h2{margin-top:1.
 code{background:var(--kertas);padding:1px 6px;border-radius:6px;font-size:.88em;overflow-wrap:anywhere}img{max-width:100%;height:auto}
 .depan{text-align:center}.depan .ikon{width:150px;border-radius:34px;box-shadow:0 6px 0 rgba(90,70,50,.25)}
 .geser{display:flex;gap:14px;overflow-x:auto;padding:8px 2px 16px}.geser img{height:420px;width:auto;border-radius:20px}
+table{border-collapse:collapse;width:100%;margin:1em 0}th,td{border:1px solid #d9cba6;padding:8px 12px;text-align:left;vertical-align:top}th{background:var(--kertas)}
 footer{text-align:center;padding:0 16px 32px;font-size:15px}
 </style></head><body><main><h1>Kebijakan Privasi Juragan Cupang</h1>
-<p><em>Terakhir diperbarui: 16 Desember 2026</em></p>
+<p><em>Terakhir diperbarui: 19 Desember 2026</em></p>
 <p>Kebijakan privasi ini menjelaskan bagaimana game <strong>Juragan Cupang</strong> (nama paket
 <code>id.biz.cloudidstudio.juragancupang</code>, selanjutnya "game") yang dibuat oleh <strong>Cloud ID Studio</strong>
 memperlakukan informasi pemain.</p>
 <h2>Ringkasnya</h2>
 <ul>
-<li>Developer <strong>tidak mengumpulkan dan tidak menyimpan</strong> data pribadi kamu di server mana pun.</li>
+<li>Developer <strong>tidak punya server sendiri</strong> dan tidak meminta nama, email, atau nomor teleponmu.
+  Simpanan game tetap berada di HP kamu.</li>
+<li>Mulai pembaruan Desember 2026, game memakai <strong>Google Analytics untuk Firebase</strong> untuk mencatat
+  pemakaian game secara umum, misalnya game dibuka atau pemain naik level. Data ini dikirim ke Google
+  dan tidak memuat nama ikan, nama panggilan, atau isi simpananmu.</li>
 <li>Game menampilkan <strong>iklan video berhadiah yang hanya diputar kalau kamu memilihnya</strong>
   (tombol "Bonus Video" di menu Toko). Iklan ini disediakan oleh <strong>Google AdMob</strong>,
   yang dapat mengumpulkan data tertentu dari perangkat seperti dijelaskan di bawah.</li>
@@ -26,7 +31,7 @@ memperlakukan informasi pemain.</p>
   oleh <strong>Google Play</strong>. Developer tidak pernah menerima data kartu atau pembayaranmu.</li>
 <li>Simpanan game juga bisa ikut <strong>dicadangkan Android</strong> ke Google Drive kamu, kalau Cadangan Google
   di HP kamu menyala. Kamu juga bisa mengekspornya sendiri menjadi satu file.</li>
-<li>Semua fitur lain bisa dimainkan tanpa menonton iklan dan tanpa internet. Game ini tidak punya login.</li>
+<li>Semua fitur bisa dimainkan tanpa menonton iklan dan tanpa internet. Game ini tidak punya login.</li>
 </ul>
 <h2>Data yang disimpan di perangkat</h2>
 <p>Untuk menyimpan kemajuan permainan, game membuat satu file simpanan di folder data
@@ -85,6 +90,67 @@ Data dikirim melalui koneksi terenkripsi. Penjelasan lengkap ada di:</p>
 </ul>
 <p>Developer tidak menerima data pribadi dari Google, hanya laporan gabungan seperti jumlah iklan
 yang ditonton dan pendapatan iklan.</p>
+<h2>Analitik (Google Analytics untuk Firebase)</h2>
+<p>Mulai pembaruan Desember 2026, game memakai <strong>Google Analytics untuk Firebase</strong> dari Google LLC.
+Layanan ini dipakai developer untuk mengetahui berapa banyak orang yang memainkan game, bagian mana
+yang sering dipakai, dan apakah iklan game di luar sana mendatangkan pemain.</p>
+<p>Berbeda dengan iklan, analitik berjalan sejak game pertama kali dibuka, tanpa perlu kamu menekan apa pun.
+Data yang dapat dikumpulkan SDK Firebase dan dikirim ke Google:</p>
+<ul>
+<li><strong>pengenal pemasangan aplikasi</strong>, yaitu kode acak yang dibuat saat game dipasang dan berganti kalau
+  game dipasang ulang,</li>
+<li><strong>ID iklan perangkat</strong> (Android Advertising ID), kalau tersedia di HP kamu,</li>
+<li><strong>informasi perangkat</strong>, misalnya model HP, versi Android, bahasa, dan versi game,</li>
+<li><strong>perkiraan lokasi kasar</strong> (negara dan kota) yang diturunkan dari alamat IP,</li>
+<li><strong>pemakaian game</strong>, misalnya game pertama kali dibuka, lama satu sesi bermain, dan pembelian
+  Paket Juragan lewat Google Play.</li>
+</ul>
+<p>Selain itu, game mencatat lima kejadian di dalam permainan:</p>
+<table>
+<thead>
+<tr>
+<th>Kejadian</th>
+<th>Isi yang dikirim</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tutorial selesai</td>
+<td>Tidak ada isi tambahan</td>
+</tr>
+<tr>
+<td>Naik level</td>
+<td>Angka level yang baru</td>
+</tr>
+<tr>
+<td>Trofi diklaim</td>
+<td>Jenis trofinya</td>
+</tr>
+<tr>
+<td>Bonus Video ditonton sampai selesai</td>
+<td>Jenis bonusnya</td>
+</tr>
+<tr>
+<td>Paket Juragan aktif</td>
+<td>Tidak ada isi tambahan</td>
+</tr>
+</tbody>
+</table>
+<p>Game <strong>tidak mengirim</strong> nama ikan yang kamu tulis, nama panggilanmu, jumlah uang di dalam game,
+atau isi file simpanan. Developer melihat laporan di Firebase, yang sebagian besar berupa angka gabungan,
+dan tidak menerima nama atau kontakmu dari sana.</p>
+<p>Game ini belum punya tombol untuk mematikan analitik. Yang bisa kamu lakukan saat ini:</p>
+<ul>
+<li>mereset atau menghapus ID iklan di <strong>Setelan Android &gt; Google &gt; Iklan</strong>,</li>
+<li>menghapus game, yang membuat pengenal pemasangannya tidak dipakai lagi,</li>
+<li>menghubungi kami lewat kontak di bawah kalau ingin data analitikmu dihapus. Kami akan membantu
+  sebisanya, karena data itu disimpan Google dengan pengenal acak dan tidak dengan namamu.</li>
+</ul>
+<p>Penjelasan dari Google ada di:</p>
+<ul>
+<li>Privasi dan keamanan di Firebase: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+<li>Cara Google memakai data dari aplikasi mitra: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+</ul>
 <h2>Pembelian dalam aplikasi (Google Play)</h2>
 <p>Paket Juragan dibeli lewat sistem pembayaran <strong>Google Play Billing</strong>. Seluruh pembayaran
 (metode pembayaran, data kartu, alamat penagihan, dan sebagainya) dikumpulkan dan diproses
@@ -103,15 +169,16 @@ atau hubungi kami lewat kontak di bawah.</p>
 <li>Tidak memakai lokasi GPS, kamera, mikrofon, atau kontak kamu. File di HP kamu tidak dibuka, kecuali
   file simpanan yang kamu pilih sendiri saat ekspor atau impor.</li>
 <li>Tidak menyimpan atau mengirim data pembayaranmu (semuanya diurus Google Play).</li>
+<li>Tidak mengirim isi simpanan game ke Google Analytics.</li>
 <li>Tidak menjual data pribadi kamu.</li>
 </ul>
 <h2>Izin aplikasi</h2>
 <ul>
 <li><strong>Getar (vibrate)</strong> untuk efek getar saat bermain. Getar bisa dimatikan di menu Pengaturan.</li>
-<li><strong>Internet dan status jaringan</strong>, hanya untuk memuat iklan video berhadiah dan memeriksa pembelian di
-  Google Play.</li>
+<li><strong>Internet dan status jaringan</strong>, untuk memuat iklan video berhadiah, memeriksa pembelian di
+  Google Play, dan mengirim data analitik.</li>
 <li><strong>Google Play Billing</strong> (<code>com.android.vending.BILLING</code>), untuk membeli dan memulihkan Paket Juragan.</li>
-<li><strong>ID iklan (AD_ID)</strong>, dipakai oleh SDK Google Mobile Ads seperti dijelaskan di atas.</li>
+<li><strong>ID iklan (AD_ID)</strong>, dipakai oleh SDK Google Mobile Ads dan Google Analytics seperti dijelaskan di atas.</li>
 </ul>
 <h2>Anak-anak</h2>
 <p>Game ini tidak ditujukan khusus untuk anak di bawah 13 tahun, dan developer tidak dengan sengaja
