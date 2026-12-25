@@ -13,7 +13,7 @@ code{background:var(--kertas);padding:1px 6px;border-radius:6px;font-size:.88em;
 table{border-collapse:collapse;width:100%;margin:1em 0}th,td{border:1px solid #d9cba6;padding:8px 12px;text-align:left;vertical-align:top}th{background:var(--kertas)}
 footer{text-align:center;padding:0 16px 32px;font-size:15px}
 </style></head><body><main><h1>Kebijakan Privasi Juragan Cupang</h1>
-<p><em>Terakhir diperbarui: 19 Desember 2026</em></p>
+<p><em>Terakhir diperbarui: 25 Desember 2026</em></p>
 <p>Kebijakan privasi ini menjelaskan bagaimana game <strong>Juragan Cupang</strong> (nama paket
 <code>id.biz.cloudidstudio.juragancupang</code>, selanjutnya "game") yang dibuat oleh <strong>Cloud ID Studio</strong>
 memperlakukan informasi pemain.</p>
@@ -38,6 +38,9 @@ memperlakukan informasi pemain.</p>
 aplikasi di HP kamu. File itu berisi data permainan saja, misalnya ikan, uang di dalam game,
 level, dekorasi, misi, pengaturan suara, nama ikan yang kamu tulis sendiri, dan waktu bonus video.
 Status Paket Juragan disimpan di file terpisah (lihat bagian Pembelian dalam aplikasi).</p>
+<p>Saat pertama kali bermain, game menanyakan <strong>tahun lahirmu</strong>. Jawabannya disimpan di file terpisah
+di HP kamu dan <strong>tidak dikirim</strong> ke developer, ke Google, atau ke pihak lain. Gunanya hanya untuk
+mengatur iklan dan analitik sesuai umur, seperti dijelaskan di bagian Anak-anak.</p>
 <ul>
 <li>File ini <strong>tidak pernah dikirim</strong> ke developer. File ini hanya keluar dari HP lewat cadangan
   Android, atau kalau kamu mengekspornya sendiri. Keduanya dijelaskan di bawah.</li>
@@ -94,7 +97,8 @@ yang ditonton dan pendapatan iklan.</p>
 <p>Mulai pembaruan Desember 2026, game memakai <strong>Google Analytics untuk Firebase</strong> dari Google LLC.
 Layanan ini dipakai developer untuk mengetahui berapa banyak orang yang memainkan game, bagian mana
 yang sering dipakai, dan apakah iklan game di luar sana mendatangkan pemain.</p>
-<p>Berbeda dengan iklan, analitik berjalan sejak game pertama kali dibuka, tanpa perlu kamu menekan apa pun.
+<p>Analitik baru menyala setelah kamu memilih tahun lahir di awal permainan, dan hanya untuk pemain berumur
+13 tahun ke atas. Setelah itu analitik berjalan sendiri setiap kali game dibuka.
 Data yang dapat dikumpulkan SDK Firebase dan dikirim ke Google:</p>
 <ul>
 <li><strong>pengenal pemasangan aplikasi</strong>, yaitu kode acak yang dibuat saat game dipasang dan berganti kalau
@@ -105,7 +109,7 @@ Data yang dapat dikumpulkan SDK Firebase dan dikirim ke Google:</p>
 <li><strong>pemakaian game</strong>, misalnya game pertama kali dibuka, lama satu sesi bermain, dan pembelian
   Paket Juragan lewat Google Play.</li>
 </ul>
-<p>Selain itu, game mencatat lima kejadian di dalam permainan:</p>
+<p>Selain itu, game mencatat enam kejadian di dalam permainan:</p>
 <table>
 <thead>
 <tr>
@@ -133,6 +137,10 @@ Data yang dapat dikumpulkan SDK Firebase dan dikirim ke Google:</p>
 <tr>
 <td>Paket Juragan aktif</td>
 <td>Tidak ada isi tambahan</td>
+</tr>
+<tr>
+<td>Ikut Kejuaraan Cupang</td>
+<td>Nama tingkatnya dan menang atau tidak</td>
 </tr>
 </tbody>
 </table>
@@ -183,7 +191,16 @@ atau hubungi kami lewat kontak di bawah.</p>
 <h2>Anak-anak</h2>
 <p>Game ini tidak ditujukan khusus untuk anak di bawah 13 tahun, dan developer tidak dengan sengaja
 mengumpulkan data pribadi dari anak-anak. Iklan di game dibatasi pada konten yang pantas untuk
-semua umur (rating konten iklan "G"). Kalau kamu orang tua dan merasa anakmu memberikan data
+semua umur (rating konten iklan "G").</p>
+<p>Tahun lahir yang kamu pilih di awal permainan mengatur hal berikut:</p>
+<ul>
+<li><strong>Di bawah 13 tahun:</strong> permintaan iklan ditandai untuk anak, dan analitik (Google Analytics
+  untuk Firebase) dimatikan sepenuhnya.</li>
+<li><strong>Di bawah 16 tahun:</strong> permintaan iklan ditandai sebagai pengguna di bawah umur persetujuan,
+  sehingga iklannya tidak dipersonalisasi.</li>
+<li><strong>Sebelum tahun lahir dipilih</strong>, iklan belum dimuat dan analitik belum menyala.</li>
+</ul>
+<p>Umur dihitung dari tahun saja dan dibulatkan ke bawah, jadi pemain tidak pernah dianggap lebih tua. Kalau kamu orang tua dan merasa anakmu memberikan data
 pribadi, hubungi kami lewat kontak di bawah.</p>
 <h2>Perubahan kebijakan</h2>
 <p>Kalau game nanti menambah fitur yang memakai data dengan cara lain, kebijakan ini akan
